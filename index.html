@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mishik RPG - TESTADO</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            background-color: #111;
+            color: #fff;
+            text-align: center;
+        }
+        canvas {
+            display: block;
+            margin: 40px auto;
+            background-color: #000;
+            border: 1px solid #fff;
+        }
+        #hud {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: rgba(0,0,0,0.7);
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mishik RPG</h1>
+    <div id="hud">
+        <div>Raça: Humano</div>
+        <div>Vida: 100</div>
+        <div>XP: 0</div>
+    </div>
+    <canvas id="gameCanvas" width="600" height="400"></canvas>
+    <script src="scripts/game.js"></script>
+</body>
+</html>
